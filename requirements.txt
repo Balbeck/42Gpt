@@ -1,0 +1,6 @@
+# Pipeline d'ingestion RAG - 42GPT
+pymupdf4llm       # Extraction PDF → Markdown
+chromadb          # Base de données vectorielle locale
+ollama            # Client Python pour Ollama (LLM + embeddings)
+numpy             # Calculs vectoriels (similarité cosinus)
+rich              # Affichage console joli (optionnel mais pratique)
